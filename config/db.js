@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const connectDB = async () => {
   try {
-    // Replace with your MongoDB Atlas URI if using cloud hosting
+    // mongodb://localhost:27017/school
     const conn = await mongoose.connect('mongodb://127.0.0.1:27017/socialmediadb');
     console.log(`MongoDB Connected: ${conn.connection.host}`);
   } catch (error) {
